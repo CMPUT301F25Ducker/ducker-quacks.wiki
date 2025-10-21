@@ -24,6 +24,7 @@ Below are overview images for each user role. Click on any image to view the ful
 
 # CRC Cards
 These CRC Cards represent the classes which make up the DuckDuckGoose app
+
 The draw.io project can be accessed [here](https://drive.google.com/file/d/1ybb41HurfBBnOUF6_spD4rceESM7l95g/view) 
 
 ## Invitation
