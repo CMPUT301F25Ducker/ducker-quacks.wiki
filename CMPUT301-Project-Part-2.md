@@ -130,7 +130,7 @@ The draw.io project can be accessed [here](https://drive.google.com/file/d/1ybb4
 | 3. Track available replacements | 3. Invitation |
 | — | 4. Mobile Application |
 
-## Waiting List
+## Waiting List hello
 | **Responsibilities** | **Collaborators** |
 |------------------------|------------------|
 | 1. Accept Entrants joining | 1. Event |
